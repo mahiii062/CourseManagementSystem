@@ -1,0 +1,117 @@
+/* Wrapper with background image */
+.login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('../images/bgImg.png') center/cover no-repeat fixed;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Dark overlay for better text readability */
+.login-wrapper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* Adjust darkness: 0.4 = 40% dark */
+    z-index: 0;
+}
+
+/* Make sure card appears above overlay */
+.login-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 1rem;
+    padding: 2.5rem;
+    width: 360px;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.1);
+    position: relative;
+    z-index: 1;
+}
+
+/* Text styles */
+.title-text {
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: #fff;
+}
+.subtitle-text {
+    font-weight: 500;
+    font-size: 1.2rem;
+    color: #aaa;
+}
+
+/* Input fields */
+.input-group-text {
+    background: rgba(0,0,0,0.4);
+    color: #fff;
+    border: none;
+    border-radius: 50px 0 0 50px;
+}
+.form-control {
+    border: none;
+    border-radius: 0 50px 50px 0;
+    background: rgba(0,0,0,0.3);
+    color: #fff;
+}
+.form-control::placeholder {
+    color: #aaa;
+}
+.form-control:focus {
+    background: rgba(0,0,0,0.5);
+    box-shadow: none;
+    color: #fff;
+}
+
+/* Select field customization */
+select.form-control {
+    background: rgba(0,0,0,0.3);
+    color: #fff;
+    border: none;
+    border-radius: 0 50px 50px 0;
+    padding-left: 0.75rem;
+}
+select.form-control option {
+    color: #000;
+    background-color: #fff;
+}
+
+/* Button */
+.btn-animated {
+    background: linear-gradient(90deg, #0d47a1, #1976d2);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    border: none;
+}
+.btn-animated:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    background: linear-gradient(90deg, #1e88e5, #42a5f5);
+}
+
+/* Small text */
+.small-text {
+    font-size: 0.85rem;
+    color: #aaa;
+}
+.register-link {
+    color: #00d4ff;
+    text-decoration: none;
+}
+.register-link:hover {
+    text-decoration: underline;
+}
+
+/* Alert messages */
+.alert {
+    border-radius: 0.5rem;
+}
